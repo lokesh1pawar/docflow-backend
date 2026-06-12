@@ -1,0 +1,19 @@
+app = "docflow-api-lokesh"
+primary_region = "sjc"
+
+[build]
+
+[env]
+  PORT = "3001"
+  FRONTEND_URL = "https://docflow-aajia.vercel.app/"
+
+[http_service]
+  internal_port = 3001
+  force_https = true
+  auto_stop_machines = true
+  auto_start_machines = true
+
+[[vm]]
+  memory = "256mb"
+  cpu_kind = "shared"
+  cpus = 1
